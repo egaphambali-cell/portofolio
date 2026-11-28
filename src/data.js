@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Ega Adinda Putra Hambali',
   handle: '@egaphambali',
-  roles: ['Full-Stack Web Developer.', 'Programmer', 'Data Analyst', 'IT Support'],
+  roles: ['Web Developer', 'Programmer', 'Data Analyst', 'IT Support'],
   about:
     'Lulusan S1 Teknik Informatika STMIK Mardira Indonesia (2026) dengan IPK 3,71. Memiliki pemahaman kuat dalam analisis sistem, manajemen basis data, serta pengembangan aplikasi berbasis web. Berpengalaman magang sebagai Full-Stack Web Developer di bidang sistem informasi, seperti merancang UI/UX, mengembangkan front-end, membangun back-end dengan Laravel dan MySQL, sampai mengelola hosting website.',
   email: 'egaphambali@gmail.com',
@@ -51,15 +51,16 @@ export const skills = {
 export const education = [
   {
     school: 'STMIK Mardira Indonesia',
+    logo: '/logo/stmik-mardira.png',
     major: 'S1 Teknik Informatika',
     period: '2022–2026',
     gpa: '3,71 / 4,00',
     thesis: 'Perbandingan Kinerja Algoritma Naive Bayes Classifier, Support Vector Machine dan XGBoost dalam Analisis Sentimen untuk Menilai Efektivitas Aplikasi Lyfta',
-    photo: '/foto-wisuda.jpg',
   },
   {
     idLabel: 'ID_SISWA.sys',
     schoolLabel: 'Sekolah',
+    logo: '/logo/smkn-2cmi.png',
     school: 'SMK Negeri 2 Cimahi',
     major: 'Mekatronika',
     period: '2018–2022',
@@ -68,7 +69,7 @@ export const education = [
 
 export const experiences = [
   {
-    role: 'Web Developer (Internship)',
+    role: 'Full-Stack Web Developer (Internship)',
     company: 'PT Pesona Kreatif Nusantara – Studio Prewed',
     period: '2025–2026',
     points: [

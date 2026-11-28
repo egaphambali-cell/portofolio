@@ -79,8 +79,7 @@ img { max-width: 100%; }
 .tag { background: var(--surface); border: 1.5px solid var(--ink); transition: transform 0.25s, translate 0.2s ease-out; z-index: 2; }
 .tag:hover { transform: translateY(-6px) rotate(-2deg); }
 .tag small { font: 500 0.6rem var(--mono); letter-spacing: 0.14em; text-transform: uppercase; }
-.tag-circle { left: -2%; top: 2%; width: 26%; aspect-ratio: 1; border-radius: 50%; display: grid; place-content: center; text-align: center; translate: calc(var(--px) * -16px) calc(var(--py) * -12px); }
-.tag-circle b { font-size: 1.8rem; font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; }
+.tag-circle { left: -2%; top: 2%; width: 26%; aspect-ratio: 1; border-radius: 50%; border-width: 3px; display: flex; align-items: center; justify-content: center; translate: calc(var(--px) * -16px) calc(var(--py) * -12px); }
 .tag-label { right: 0; top: 12%; width: 31%; border-radius: 6px; overflow: hidden; translate: calc(var(--px) * 18px) calc(var(--py) * 10px); }
 .tl-top { background: var(--ink); color: var(--bg); padding: 10px; font-size: 1.4rem; line-height: 1; }
 .tl-body { display: grid; gap: 8px; padding: 10px; }
@@ -252,3 +251,16 @@ img { max-width: 100%; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .sec { opacity: 1; transform: none; }
 }
+
+/* mata Baymax */
+.eyes { position: relative; display: flex; justify-content: space-between; align-items: center; width: 75%; min-width: 64px; padding: 0; color: var(--ink); --d: clamp(12px, 2.8vw, 25px); }
+.eyes::before { content: ''; position: absolute; left: calc(var(--d) / 2); right: calc(var(--d) / 2); top: 50%; height: 4px; translate: 0 -50%; background: currentColor; }
+.eyes b { display: none; }
+.eyes i { position: relative; z-index: 1; flex: none; width: var(--d); height: var(--d); border-radius: 50%; background: currentColor; animation: blink 1.5s infinite; }
+@keyframes blink { 0%, 94%, 100% { scale: 1; } 97% { scale: 1 0.1; } }
+.bubble { position: absolute; left: 50%; top: -34px; translate: -50% 0; padding: 2px 14px; border-radius: 999px; background: var(--ink); color: var(--bg); font: normal 0.72rem var(--mono); white-space: nowrap; animation: fade 0.2s both; }
+
+/* logo tunggal di kartu pendidikan */
+.edu-head { display: flex; align-items: center; gap: 18px; margin-bottom: 14px; }
+.edu-head .edu-major { margin-bottom: 0; }
+.edu-logo { flex: none; height: 64px; width: auto; max-width: 96px; object-fit: contain; }

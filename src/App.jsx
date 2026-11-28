@@ -14,6 +14,7 @@ const SECTIONS = [
 ]
 const pad = (n) => String(n).padStart(2, '0')
 
+const CV = { href: '/cv-ega.pdf', name: 'CV-Ega-Adinda-Putra-Hambali.pdf' }
 /* ---------- hook dan komponen kecil ---------- */
 function useInView(ref, threshold = 0.4) {
   const [seen, setSeen] = useState(false)
@@ -134,6 +135,33 @@ function SideIndex({ active }) {
   )
 }
 
+/* mata Baymax: dua titik dan satu garis. Mengikuti kursor, berkedip, klik untuk tos tinju */
+function Eyes() {
+  const ref = useRef(null)
+  const [o, setO] = useState({ x: 0, y: 0 })
+  const [say, setSay] = useState('')
+  useEffect(() => {
+    const mv = (e) => {
+      const r = ref.current?.getBoundingClientRect()
+      if (!r) return
+      const dx = e.clientX - (r.left + r.width / 2), dy = e.clientY - (r.top + r.height / 2)
+      const d = Math.hypot(dx, dy) || 1, k = Math.min(1, d / 260)
+      setO({ x: (dx / d) * k * 6, y: (dy / d) * k * 6 })
+    }
+    window.addEventListener('pointermove', mv)
+    return () => window.removeEventListener('pointermove', mv)
+  }, [])
+  const t = { translate: `${o.x}px ${o.y}px` }
+  const hit = () => { setSay('Ba-la-la-la-la'); setTimeout(() => setSay(''), 1600) }
+  return (
+    <button ref={ref} className="eyes" onClick={hit} aria-label="Baymax: klik untuk tos tinju">
+      <i style={t} /><b /><i style={t} />
+      {say && <em className="bubble" role="status">{say}</em>}
+    </button>
+  )
+}
+
+
 /* ---------- hero ---------- */
 function Hero() {
   const onMove = (e) => {
@@ -156,6 +184,7 @@ function Hero() {
         </p>
         <div className="hero-cta">
           <a href="#proyek" className="btn">Lihat proyek <span aria-hidden="true">→</span></a>
+          <a href={CV.href} download={CV.name} className="btn ghost">Unduh CV</a>
           <a href="#kontak" className="btn ghost">Hubungi saya</a>
         </div>
       </div>
@@ -165,8 +194,7 @@ function Hero() {
           <img src={profile.photo} alt={profile.name} onError={(e) => (e.currentTarget.style.display = 'none')} />
         </div>
         <div className="tag tag-circle">
-          <small>IPK</small>
-          <b>3,71</b>
+          <Eyes />
         </div>
         <div className="tag tag-label">
           <div className="tl-top" aria-hidden="true">↓</div>
@@ -194,7 +222,7 @@ function About() {
         <p className="sum-text">{profile.about}</p>
         <figure className="sum-fig">
           <div className="sum-photo cut">
-            <img src={profile.photoFormal || '/foto-formal.jpg'} alt={`Foto formal ${profile.name}`} onError={(e) => (e.currentTarget.style.display = 'none')} />
+            <img src={profile.photoFormal || '/foto-wisuda.jpg'} alt={`Foto formal ${profile.name}`} onError={(e) => (e.currentTarget.style.display = 'none')} />
           </div>
           <figcaption><span></span><Barcode seed={profile.name} bars={22} /></figcaption>
         </figure>
@@ -212,16 +240,16 @@ function EduCard({ e }) {
   const [g, m] = e.gpa ? e.gpa.split('/').map((x) => parseFloat(x.replace(',', '.'))) : []
   const pct = g && m ? Math.min((g / m) * 100, 100) : 0
   return (
-    <article className={e.photo ? 'edu' : 'edu nophoto'} ref={ref}>
+    <article className="edu nophoto" ref={ref}>
       <div className="edu-tab"><b>{level}</b><span>{e.period}</span></div>
-      {e.photo && (
-        <div className="edu-photo">
-          <img src={e.photo} alt={`Foto ${e.school}`} onError={(ev) => (ev.currentTarget.style.display = 'none')} />
-        </div>
-      )}
       <div className="edu-main">
-        <h3>{e.school}</h3>
-        <p className="edu-major">{e.major}</p>
+      <div className="edu-head">
+        {e.logo && <img className="edu-logo" src={e.logo} alt="" onError={(ev) => (ev.currentTarget.style.display = 'none')} />}
+        <div>
+          <h3>{e.school}</h3>
+          <p className="edu-major">{e.major}</p>
+        </div>
+      </div>
         <dl className="kv">
           <div><dt>Tahun</dt><dd>{e.period} · lulus {year}</dd></div>
           {e.gpa && (
@@ -240,10 +268,7 @@ function EduCard({ e }) {
 }
 
 function Education() {
-  const list = (Array.isArray(education) ? education : [education]).map((e, i) => ({
-    ...e,
-    photo: e.photo ?? (i === 0 ? '/foto-wisuda.jpg' : undefined),
-  }))
+  const list = Array.isArray(education) ? education : [education]
   return (
     <Section id="pendidikan" title="Pendidikan">
       <div className="edu-list">
@@ -542,6 +567,10 @@ function Contact() {
                 {label === 'EMAIL' && <button className="ct-copy" onClick={copy} title="Salin alamat email">Salin</button>}
               </div>
             ))}
+            <div className="ct-item">
+              <dt>CV</dt>
+              <dd><a href={CV.href} download={CV.name}>Unduh CV (PDF)<span aria-hidden="true"> ↓</span></a></dd>
+            </div>
           </dl>
         </div>
       </div>
