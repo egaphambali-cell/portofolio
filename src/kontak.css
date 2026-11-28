@@ -1,0 +1,51 @@
+/* ===== Kontak: footer penuh (selalu gelap) dengan kartu formulir terang ===== */
+.ct { position: relative; isolation: isolate; margin-top: 130px; padding: 0 4vw 24px; min-height: min(100svh, 780px); display: flex; flex-direction: column; background: #0c0c0c; color: #f3f3f1; border-top: 1px solid #ffffff22; }
+.ct::before { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, #0c0c0cf2 0%, #0c0c0ca8 50%, #0c0c0ce6 100%), var(--bg-img) center / cover no-repeat; }
+.ct-inner { flex: 1; width: 100%; max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1fr 420px; grid-template-areas: "head form" "info form"; gap: 0 48px; }
+
+.ct-head { grid-area: head; display: flex; align-items: flex-end; min-height: 220px; padding-top: 30px; }
+.ct-title { font-weight: 800; font-size: clamp(1.7rem, 3.4vw, 2.6rem); line-height: 1.1; letter-spacing: -0.03em; margin: 0; }
+
+.ct-form-wrap { grid-area: form; margin-top: -96px; align-self: start; }
+.ct-card { background: #f3f3f1; color: #0c0c0c; border-radius: 10px; padding: 26px 28px 28px; box-shadow: 0 24px 60px -20px #000c; }
+.ct-card-top { font: 500 0.64rem var(--mono); letter-spacing: 0.16em; color: #6b6b68; margin-bottom: 8px; }
+
+.ct-info { grid-area: info; align-self: end; padding: 8px 0 8px; }
+.ct-list { margin: 0; }
+.ct-item { display: grid; grid-template-columns: 110px 1fr auto; gap: 14px; align-items: baseline; padding: 14px 0; border-top: 1px dashed #ffffff40; }
+.ct-item:last-child { border-bottom: 1px dashed #ffffff40; }
+.ct-item dt { font: 500 0.66rem var(--mono); letter-spacing: 0.16em; color: #9b9b97; }
+.ct-item dd { margin: 0; min-width: 0; }
+.ct-item a { font-size: 1rem; overflow-wrap: anywhere; transition: letter-spacing 0.2s; }
+.ct-item a span { display: inline-block; transition: transform 0.2s; }
+.ct-item a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.ct-item a:hover span { transform: translate(2px, -2px); }
+.ct-copy { font: 500 0.64rem var(--mono); letter-spacing: 0.12em; text-transform: uppercase; border: 1px solid #f3f3f1; border-radius: 999px; padding: 3px 12px; transition: background 0.15s, color 0.15s; }
+.ct-copy:hover { background: #f3f3f1; color: #0c0c0c; }
+
+.ct-bottom { max-width: 1180px; width: 100%; margin: 34px auto 0; padding-top: 16px; border-top: 1px dashed #ffffff40; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; font: 500 0.72rem var(--mono); letter-spacing: 0.06em; color: #9b9b97; }
+
+/* formulir */
+.ct-form { display: grid; gap: 18px; position: relative; }
+.ct-field { display: grid; gap: 2px; font: 500 0.64rem var(--mono); letter-spacing: 0.14em; text-transform: uppercase; color: #6b6b68; }
+.ct-field small { text-transform: none; letter-spacing: 0; color: #8f8f8b; font-family: var(--sans); font-size: 0.74rem; }
+.ct-field input, .ct-field textarea { font-family: var(--sans); font-size: 1rem; letter-spacing: 0; text-transform: none; color: #0c0c0c; background: transparent; border: 0; border-bottom: 1.5px solid #bdbdb8; border-radius: 0; padding: 7px 0; outline: none; transition: border-color 0.2s; }
+.ct-field textarea { resize: vertical; min-height: 88px; }
+.ct-field input:focus, .ct-field textarea:focus { border-bottom-color: #0c0c0c; }
+.ct-hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+.ct-row { display: flex; justify-content: flex-end; }
+.ct-send { background: #0c0c0c; color: #f3f3f1; border-radius: 6px; padding: 12px 26px; font: 600 0.74rem var(--mono); letter-spacing: 0.14em; text-transform: uppercase; transition: transform 0.2s, letter-spacing 0.2s; }
+.ct-send:hover { transform: translateY(-2px); letter-spacing: 0.18em; }
+.ct-send[disabled] { opacity: 0.6; cursor: progress; }
+.ct-msg { margin: 0; font-size: 0.88rem; line-height: 1.5; }
+.ct-msg.ok { color: #1c6b2f; }
+.ct-msg.error { color: #b3261e; }
+
+@media (max-width: 900px) {
+  .ct-inner { grid-template-columns: 1fr; grid-template-areas: "head" "form" "info"; }
+  .ct-head { min-height: 120px; }
+  .ct-form-wrap { margin-top: 8px; }
+  .ct-info { margin-top: 36px; }
+  .ct-item { grid-template-columns: 1fr auto; gap: 4px 14px; }
+  .ct-item dt { grid-column: 1 / -1; }
+}
