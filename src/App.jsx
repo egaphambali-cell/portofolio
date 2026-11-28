@@ -251,7 +251,7 @@ function EduCard({ e }) {
         </div>
       </div>
         <dl className="kv">
-          <div><dt>Tahun</dt><dd>{e.period} · lulus {year}</dd></div>
+          <div><dt>Tahun</dt><dd>{e.period}</dd></div>
           {e.gpa && (
             <div>
               <dt>IPK</dt>

@@ -1,9 +1,9 @@
 export const profile = {
   name: 'Ega Adinda Putra Hambali',
   handle: '@egaphambali',
-  roles: ['Web Developer', 'Programmer', 'Data Analyst', 'IT Support'],
+  roles: ['Web Developer', 'System Developer IT', 'Technical Writer','Programmer'],
   about:
-    'Lulusan S1 Teknik Informatika STMIK Mardira Indonesia (2026) dengan IPK 3,71. Memiliki pemahaman kuat dalam analisis sistem, manajemen basis data, serta pengembangan aplikasi berbasis web. Berpengalaman magang sebagai Full-Stack Web Developer di bidang sistem informasi, seperti merancang UI/UX, mengembangkan front-end, membangun back-end dengan Laravel dan MySQL, sampai mengelola hosting website.',
+    'Lulusan S1 Teknik Informatika STMIK Mardira Indonesia (2026) dengan IPK 3,71/4,00. Berpengalaman magang sebagai Full-Stack Web Developer yang membangun sistem informasi berbasis Laravel dan MySQL, mulai dari analisis kebutuhan sistem, perancangan arsitektur, integrasi API, hingga pengujian dan pemeliharaan dengan metode Agile. Terbiasa menyusun dokumentasi teknis (SRS, diagram UML, manual operasi dan instalasi, dokumentasi arsitektur) yang menjembatani kebutuhan bisnis dengan tim teknis. Berminat berkarier sebagai Web Developer, System Developer IT dan Technical Writer.',
   email: 'egaphambali@gmail.com',
   phone: '088219825160',
   wa: 'https://wa.me/6288219825160',
@@ -73,12 +73,15 @@ export const experiences = [
     company: 'PT Pesona Kreatif Nusantara – Studio Prewed',
     period: '2025–2026',
     points: [
-      'Membangun website sebagai pendukung media sistem informasi dan operasional perusahaan dengan metode Agile.',
-      'Merancang UI/UX website menggunakan Figma.',
-      'Mengimplementasikan tampilan antarmuka dan alur pengguna dengan HTML, CSS, dan JavaScript.',
-      'Membangun sistem backend dengan framework Laravel dan basis data MySQL.',
-      'Mengelola hosting dan publikasi website menggunakan GitHub dengan server Hostinger, sehingga website dapat diakses pelanggan secara online.',
-      'Melakukan pemeliharaan berkala agar website tetap stabil.',
+      'Menganalisis kebutuhan sistem dan merancang arsitektur aplikasi website informasi & operasional perusahaan menggunakan metode Agile.',
+      'Menyusun dokumentasi teknis, alur proses aplikasi, dan laporan hasil pengujian sistem.',
+      'Merancang diagram UML dan alur sistem menggunakan Draw.io sebagai dokumentasi desain perangkat lunak.',
+      'Merancang UI/UX dan alur pengguna website menggunakan Figma.',
+      'Mengimplementasikan tampilan antarmuka dan alur pengguna menggunakan HTML, CSS, dan JavaScript.',
+      'Membangun sistem backend dan desain basis data menggunakan framework Laravel dan MySQL.',
+      'Mengintegrasikan sistem dan API, termasuk WhatsApp, untuk mendukung proses bisnis perusahaan.',
+      'Melakukan software testing dan pemeliharaan berkala agar sistem tetap stabil dan optimal.',
+      'Mengelola hosting dan publikasi website melalui GitHub dengan server Hostinger hingga dapat diakses publik secara online.',
     ],
     images: [
       '/pengalaman/splogo.jpeg',
@@ -95,8 +98,9 @@ export const experiences = [
     company: 'PT Hana Master Jaya',
     period: '2021',
     points: [
-      'Memproduksi komponen elektronik seperti transfomator, dimulai dari memasukkan pin ke dalam bobbin hingga memastikan produk layak ke tahap berikutnya.',
-      'Memeriksa arus listrik pada komponen atau produk yang telah diproduksi untuk memastikan kualitas.',
+      'Memproduksi komponen elektronik (transformator) sesuai standar produksi, mulai dari pemasangan pin ke dalam bobbin hingga memastikan kelayakan produk untuk tahap selanjutnya.',
+      'Melakukan pemeriksaan arus listrik pada komponen dan produk hasil produksi untuk memastikan kualitas dan kesesuaian dengan standar.',
+      'Menjaga ketelitian dan konsistensi dalam proses produksi maupun quality control guna meminimalkan cacat produk dan mendukung kelancaran alur produksi.',
     ],
     images: [
       '/pengalaman/hanamaster.png',
