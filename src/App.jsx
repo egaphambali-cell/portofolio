@@ -222,7 +222,7 @@ function About() {
         <p className="sum-text">{profile.about}</p>
         <figure className="sum-fig">
           <div className="sum-photo cut">
-            <img src={profile.photoFormal || '/foto-wisuda.jpg'} alt={`Foto formal ${profile.name}`} onError={(e) => (e.currentTarget.style.display = 'none')} />
+            <img src={profile.photoFormal || '/foto-wisuda.webp'} alt={`Foto formal ${profile.name}`} onError={(e) => (e.currentTarget.style.display = 'none')} />
           </div>
           <figcaption><span></span><Barcode seed={profile.name} bars={22} /></figcaption>
         </figure>

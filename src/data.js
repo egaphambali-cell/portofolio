@@ -9,33 +9,34 @@ export const profile = {
   wa: 'https://wa.me/6288219825160',
   linkedin: 'https://www.linkedin.com/in/ega-adinda-putra-hambali',
   instagram: 'https://instagram.com/egaphambali',
-  photo: '/foto.png', // taruh foto (PNG transparan) di folder public/
+  photo: '/foto.webp', // taruh foto (PNG transparan) di folder public/
 }
 
 export const skills = {
   'Web Development': [
-    { name: 'HTML', icon: '/skills/html.png' },
-    { name: 'CSS', icon: '/skills/css.png' },
-    { name: 'JavaScript', icon: '/skills/javascript.png' },
-    { name: 'PHP', icon: '/skills/php.png' },
-    { name: 'Laravel', icon: '/skills/laravel.png' },
+    { name: 'HTML', icon: '/skills/html.webp' },
+    { name: 'CSS', icon: '/skills/css.webp' },
+    { name: 'JavaScript', icon: '/skills/javascript.webp' },
+    { name: 'PHP', icon: '/skills/php.webp' },
+    { name: 'Laravel', icon: '/skills/laravel.webp' },
   ],
   'Database Management': [
-    { name: 'SQL / MySQL', icon: '/skills/mysql.png' },
+    { name: 'SQL / MySQL', icon: '/skills/mysql.webp' },
   ],
   'Data Analysis': [
-    { name: 'Python', icon: '/skills/python.png' },
-    { name: 'Google Colab', icon: '/skills/colab.png' },
+    { name: 'Python', icon: '/skills/python.webp' },
+    { name: 'Google Colab', icon: '/skills/colab.webp' },
   ],
   'System Design and Flow': [
-    { name: 'Figma', icon: '/skills/figma.png' },
-    { name: 'Draw io', icon: '/skills/drawio.png' },
+    { name: 'Figma', icon: '/skills/figma.webp' },
+    { name: 'Draw io', icon: '/skills/drawio.webp' },
   ],
   'Tools and Software': [
-    { name: 'Visual Studio Code', icon: '/skills/vscode.png' },
-    { name: 'Microsoft Word', icon: '/skills/word.png' },
-    { name: 'Microsoft Excel', icon: '/skills/excel.png' },
-    { name: 'Microsoft PowerPoint', icon: '/skills/powerpoint.png' },
+    { name: 'Visual Studio Code', icon: '/skills/vscode.webp' },
+    { name: 'Apache NetBeans', icon: '/skills/netbeans.webp' },
+    { name: 'Microsoft Word', icon: '/skills/word.webp' },
+    { name: 'Microsoft Excel', icon: '/skills/excel.webp' },
+    { name: 'Microsoft PowerPoint', icon: '/skills/powerpoint.webp' },
   ],
   'Soft Skills': [
     'Analisis & pemecahan masalah',
@@ -51,7 +52,7 @@ export const skills = {
 export const education = [
   {
     school: 'STMIK Mardira Indonesia',
-    logo: '/logo/stmik-mardira.png',
+    logo: '/logo/stmik-mardira.webp',
     major: 'S1 Teknik Informatika',
     period: '2022–2026',
     gpa: '3,71 / 4,00',
@@ -60,7 +61,7 @@ export const education = [
   {
     idLabel: 'ID_SISWA.sys',
     schoolLabel: 'Sekolah',
-    logo: '/logo/smkn-2cmi.png',
+    logo: '/logo/smkn-2cmi.webp',
     school: 'SMK Negeri 2 Cimahi',
     major: 'Mekatronika',
     period: '2018–2022',
@@ -84,13 +85,13 @@ export const experiences = [
       'Mengelola hosting dan publikasi website melalui GitHub dengan server Hostinger hingga dapat diakses publik secara online.',
     ],
     images: [
-      '/pengalaman/splogo.jpeg',
-      '/pengalaman/sp-1.jpeg',
-      '/pengalaman/sp-2.jpeg',
-      '/pengalaman/sp-3.jpeg',
-      '/pengalaman/sp-4.jpeg',
-      '/pengalaman/sp-5.jpeg',
-      '/pengalaman/sp-6.jpeg',
+      '/pengalaman/splogo.webp',
+      '/pengalaman/sp-1.webp',
+      '/pengalaman/sp-2.webp',
+      '/pengalaman/sp-3.webp',
+      '/pengalaman/sp-4.webp',
+      '/pengalaman/sp-5.webp',
+      '/pengalaman/sp-6.webp',
     ],
   },
   {
@@ -103,24 +104,23 @@ export const experiences = [
       'Menjaga ketelitian dan konsistensi dalam proses produksi maupun quality control guna meminimalkan cacat produk dan mendukung kelancaran alur produksi.',
     ],
     images: [
-      '/pengalaman/hanamaster.png',
-      '/pengalaman/hanamaster-1.png',
-      '/pengalaman/hanamaster-2.png',
+      '/pengalaman/hanamaster.webp',
+      '/pengalaman/hanamaster-1.webp',
+      '/pengalaman/hanamaster-2.webp',
     ],
   },
 ]
 
 export const projects = [
   {
-    title: 'Website Sistem Informasi dan Operasional Studio Prewed',
+    title: 'WEBSITE SISTEM INFORMASI DAN OPERASIONAL STUDIO PREWED',
     type: 'Web',
-    tag: 'Magang',
     company: 'PT Pesona Kreatif Nusantara – Studio Prewed',
     images: [
-      '/proyek/prewed-1.png',
-      '/proyek/prewed-2.png',
-      '/proyek/prewed-3.png',
-      '/proyek/prewed-4.png',
+      '/proyek/prewed-1.webp',
+      '/proyek/prewed-2.webp',
+      '/proyek/prewed-3.webp',
+      '/proyek/prewed-4.webp',
     ],
     desc: 'Studio Prewed adalah studio foto yang membutuhkan lebih dari sekadar website profil. Website ini hadir sebagai etalase digital sekaligus alat operasional: menampilkan profil studio secara lengkap, memamerkan karya, dan memudahkan calon klien menemukan paket yang sesuai.',
     features: [
@@ -134,17 +134,17 @@ export const projects = [
     tools: ['HTML', 'CSS', 'JavaScript', 'PHP', 'Laravel', 'MySQL', 'VS Code'],
   },
   {
-    title: 'Sistem Analisis Sentimen Aplikasi Lyfta',
+    title: 'PERBANDINGAN KINERJA ALGORITMA NAIVE BAYES CLASSIFIER, SUPPORT VECTOR MACHINE DAN XGBOOST DALAM ANALISIS SENTIMEN UNTUK MENILAI EFEKTIVITAS APLIKASI LYFTA',
     type: 'Data',
-    tag: 'Skripsi',
+    company: 'DASHBOARD SISTEM ANALISIS SENTIMEN APLIKASI LYFTA',
     images: [
-      '/proyek/lyfta-1.png',
-      '/proyek/lyfta-2.png',
-      '/proyek/lyfta-3.png',
-      '/proyek/lyfta-4.png',
-      '/proyek/lyfta-5.png',
-      '/proyek/lyfta-6.png',
-      '/proyek/lyfta-7.png',
+      '/proyek/lyfta-1.webp',
+      '/proyek/lyfta-2.webp',
+      '/proyek/lyfta-3.webp',
+      '/proyek/lyfta-4.webp',
+      '/proyek/lyfta-5.webp',
+      '/proyek/lyfta-6.webp',
+      '/proyek/lyfta-7.webp',
     ],
       desc: 'Membangun sistem analisis sentimen end-to-end yang membandingkan performa algoritma Naive Bayes, Support Vector Machine dan XGBoost di Google Colab, serta mengemas hasil analisisnya ke dalam dashboard web interaktif sebagai antarmuka utama visualisasi data dan prediksi sentimen secara real-time.',
       features: [
@@ -158,16 +158,16 @@ export const projects = [
       tools: ['Python', 'Google Colab', 'HTML', 'CSS', 'PHP', 'MySQL', 'VS Code'],
   },
 {
-  title: 'Sistem Pendukung Keputusan Pemilihan Program Latihan Gym Terbaik (Metode TOPSIS)',
+  title: 'PEMILIHAN PROGRAM LATIHAN GYM TERBAIK MENGGUNAKAN METODE TECHNIQUE FOR ORDER PREFERENCE BY SIMILARITY TO IDEAL SOLUTION (TOPSIS)',
   type: 'Data',
-  tag: 'Proyek pribadi',
+  company: 'SISTEM PEMILIHAN PROGRAM LATIHAN GYM TERBAIK',
   images: [
-    '/proyek/spk-1.png',
-    '/proyek/spk-2.png',
-    '/proyek/spk-3.png',
-    '/proyek/spk-4.png',
-    '/proyek/spk-5.png',
-    '/proyek/spk-6.png',
+    '/proyek/spk-1.webp',
+    '/proyek/spk-2.webp',
+    '/proyek/spk-3.webp',
+    '/proyek/spk-4.webp',
+    '/proyek/spk-5.webp',
+    '/proyek/spk-6.webp',
   ],
   desc: 'Mengembangkan aplikasi Sistem Pendukung Keputusan (SPK) berbasis web yang dirancang untuk membantu pengguna menentukan program latihan gym paling optimal secara objektif. Sistem ini mengimplementasikan metode TOPSIS (Technique for Order Preference by Similarity to Ideal Solution) untuk meranking berbagai alternatif program latihan berdasarkan multi-kriteria, seperti intensitas, durasi, dan risiko cedera, guna menggantikan proses pemilihan manual yang subjektif.',
   features: [
@@ -182,16 +182,17 @@ export const projects = [
   tools: ['HTML', 'CSS', 'PHP', 'Laravel', 'MySQL', 'VS Code'],
 },
   {
-    title: 'Greeny Pick Up: Digital Waste Pickup Solution',
+    title: 'GREENY PICK UP: DIGITAL WASTE PICK UP SOLUTION',
     type: '',
     tag: '',
+    company: 'PROTOTYPE MOBILE APLLICATION GREENY PICK UP',
     images: [
-      '/proyek/gp-1.png',
-      '/proyek/gp-2.png',
-      '/proyek/gp-3.png',
-      '/proyek/gp-4.png',
-      '/proyek/gp-5.png',
-      '/proyek/gp-6.png',
+      '/proyek/gp-1.webp',
+      '/proyek/gp-2.webp',
+      '/proyek/gp-3.webp',
+      '/proyek/gp-4.webp',
+      '/proyek/gp-5.webp',
+      '/proyek/gp-6.webp',
     ],
     desc: 'Merancang dan mengembangkan konsep solusi digital berupa aplikasi mobile (Android & iOS) bernama Greeny Pick Up untuk mengatasi masalah ketidakpastian jadwal pengangkutan sampah rumah tangga di Indonesia. Proyek ini menggabungkan riset pasar berbasis data (validasi 61 responden) dengan perancangan ekosistem digital end-to-end, menghubungkan rumah tangga dengan layanan penjemputan sampah terjadwal, on-demand, serta integrasi bank sampah untuk mendorong ekonomi sirkular.',
     features: [
